@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/satty41/sightline/security/advisories/new
+    about: Report privately. Never open a public issue for a security problem.
+  - name: Ask a question or start a discussion
+    url: https://github.com/satty41/sightline/discussions
+    about: Questions about architecture, design decisions, or usage.
+  - name: Architecture and security documentation
+    url: https://github.com/satty41/sightline/tree/main/docs
+    about: The design is documented in detail — the answer may already be there.
